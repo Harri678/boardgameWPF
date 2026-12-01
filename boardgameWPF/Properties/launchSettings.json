@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "boardgameWPF": {
+      "commandName": "Project"
+    },
+    "boardgameConsole": {
+      "commandName": "Project",
+      "commandLineArgs": "--stat"
+    }
+  }
+}
